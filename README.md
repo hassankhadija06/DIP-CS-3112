@@ -23,6 +23,8 @@ Lab submissions for the **Digital Image Processing** course (CS-3112), Semester 
 | [Lab 03](Lab%2003) | Brightness, contrast, gamma correction, negatives, histogram equalization, and thresholding | Done |
 | [Lab 04](Lab%2004) | Scaling, cropping, flipping, translation, rotation, interpolation, and input validation | Done |
 | [Lab 05](Lab%2005) | 2-D convolution and mean, Gaussian, and median image-noise filtering | Done |
+| [Lab 06](Lab%2006) | Binary and grayscale morphology, structuring elements, and morphological image operations | Done |
+| [Lab 07](Lab%2007) | Frequency-domain low-pass, high-pass, high-boost, and notch-reject filtering | Done |
 
 ## Repository Structure
 
@@ -33,7 +35,9 @@ DIP-CS-3112/
 ├── Lab 02/
 ├── Lab 03/
 ├── Lab 04/
-└── Lab 05/
+├── Lab 05/
+├── Lab 06/
+└── Lab 07/
 ```
 
 Each lab folder contains its notebook or source files, supporting images or datasets where required, generated outputs, and a lab-specific README.
@@ -53,7 +57,7 @@ Each lab folder contains its notebook or source files, supporting images or data
    ```
 3. Open the required lab notebook:
    ```bash
-   jupyter notebook "Lab 05/2024-SE-09-LAB05.ipynb"
+   jupyter notebook "Lab 07/2024-SE-09-LAB07.ipynb"
    ```
 
 ## Tools Used
@@ -64,5 +68,6 @@ Each lab folder contains its notebook or source files, supporting images or data
 - Matplotlib
 - Pillow
 - scikit-image and SciPy for selected Lab 05 operations
+- scikit-image and SciPy for Labs 06–07
 - Jupyter Notebook
 
